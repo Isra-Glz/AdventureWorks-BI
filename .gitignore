@@ -1,0 +1,17 @@
+# SQL Server
+*.bak
+*.mdf
+*.ldf
+
+# Power BI cache
+*.pbix.cache
+*.tmp
+
+# Visual Studio / SSAS
+.vs/
+bin/
+obj/
+
+# System
+Thumbs.db
+.DS_Store
