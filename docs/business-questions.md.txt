@@ -1,0 +1,46 @@
+# Business Questions – AdventureWorks BI
+
+## Context
+AdventureWorks is a retail company that sells products through different channels and territories.
+The objective of this BI project is to analyze sales performance over time, by product, and by geography.
+
+## Key Business Questions
+
+1. How have total sales evolved over time?
+   - By year
+   - By quarter
+   - By month
+
+2. What are the top-selling products?
+   - By revenue
+   - By quantity sold
+
+3. Which product categories and subcategories generate the most revenue?
+
+4. How do sales perform by territory?
+   - Country
+   - Region
+   - City
+
+5. Who are the most valuable customers?
+   - Total sales per customer
+   - Purchase frequency
+
+6. What is the average order value?
+
+7. How do sales compare year over year?
+
+## Key Metrics (KPIs)
+
+- Total Sales Amount
+- Total Quantity Sold
+- Average Order Value
+- Number of Orders
+- Year-over-Year Growth
+
+## Analysis Dimensions
+
+- Time
+- Product
+- Customer
+- Territory
