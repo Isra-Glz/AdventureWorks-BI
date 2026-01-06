@@ -1,0 +1,53 @@
+# Data Model – AdventureWorks BI
+
+## Purpose
+This document defines the dimensional data model used for analytical reporting.
+The model is designed following a star schema to support OLAP analysis in SSAS and Power BI.
+
+## Business Process
+The primary business process analyzed in this model is Sales.
+Each record in the fact table represents a single sales order line.
+
+## Fact Table
+
+### FactSales
+**Grain:** One row per sales order line.
+
+**Measures:**
+- SalesAmount
+- OrderQuantity
+- OrderCount (derived)
+
+## Dimensions
+
+### DimDate
+- Date
+- Year
+- Quarter
+- Month
+- Day
+
+### DimProduct
+- ProductKey
+- ProductName
+- Category
+- Subcategory
+
+### DimCustomer
+- CustomerKey
+- CustomerName
+- CustomerType
+
+### DimTerritory
+- TerritoryKey
+- Country
+- Region
+- City
+
+
+## Relationships
+FactSales is related to all dimensions using surrogate keys:
+- FactSales.DateKey → DimDate.DateKey
+- FactSales.ProductKey → DimProduct.ProductKey
+- FactSales.CustomerKey → DimCustomer.CustomerKey
+- FactSales.TerritoryKey → DimTerritory.TerritoryKey
